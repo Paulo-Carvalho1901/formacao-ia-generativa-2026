@@ -1,0 +1,1 @@
+# formacao-ia-generativa-2026
